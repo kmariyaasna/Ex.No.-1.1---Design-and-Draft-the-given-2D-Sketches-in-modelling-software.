@@ -12,36 +12,30 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. Open new file
+2. Draw a horizontal line upward  measure of 65mm and downward of 50mm
+3. Draw a vertical line of measure of 47mm.
+4. Draw a mid point circle of 40
+5. Draw a circle (sketch- create- circle- centre diameter circle) of radius 6 using circular pattern in the create menu of count
+6. Trim the small circle
+7. Draw a circle  of measure 20 and 32 on the top point.
+8. Draw a circle  of measure 10 and 20 on the bottom point of the horizontal line
+9. Draw a circle  of radius 7 and 10 in vertical line at point  47mm
+10. Draw a another circles of diameter 128mm and 20mm
+11. Using tangent attach those circles with the top
+12. Draw a circle of dimension of 20 and 10 attach them at lower part.
+13. Then trim the outer circles
+14. Finally mirror it
+15. Then give finish sketch and extue it
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
 
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
 
 ## OUTPUT
+<img width="1240" height="725" alt="{217BD47F-54BE-4D50-A6D7-8728E976C779}" src="https://github.com/user-attachments/assets/3abc033a-2f1b-4157-a63d-1c7c4e33585d" />
+<img width="1020" height="759" alt="{CDDF6E3E-071A-460B-9092-1BE7518298AA}" src="https://github.com/user-attachments/assets/475aa63d-1470-4922-b10b-bfacf23a09c4" />
 
 
 ## RESULT
